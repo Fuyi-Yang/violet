@@ -93,11 +93,15 @@ enum Starlight {
             let first = index == 0
             let origin = part.position.x
             let distance = span * (first ? 0.11 : 0.15)
-            let low = 0.64, high = first ? 1.14 : 1.0
+            let low: CGFloat = 0.64
+            let high: CGFloat = first ? 1.14 : 1.0
+            let midpoint = (high + low) / 2
+            let amplitude = (high - low) / 2
+            let scales = sine.map { midpoint + $0 * amplitude }
             cycle(part, "position.x", seconds: first ? 10.2223 : 8.8894, phase: first ? 2.3504 : 5.5799,
                   values: sine.map { origin + $0 * distance })
             cycle(part, "transform.scale.y", seconds: first ? 7.7814 : 6.6538, phase: first ? 4.3297 : 3.8723,
-                  values: sine.map { (high + low) / 2 + $0 * (high - low) / 2 })
+                  values: scales)
         }
 
         func ride(_ strand: CALayer, at start: CGFloat, seconds: Double,
