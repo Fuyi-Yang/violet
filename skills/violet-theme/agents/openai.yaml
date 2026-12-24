@@ -1,0 +1,4 @@
+interface:
+  display_name: "Violet Theme"
+  short_description: "Make a local Violet wallpaper and matching menu bar"
+  default_prompt: "Use $violet-theme to create and preview a theme from my local picture or video."

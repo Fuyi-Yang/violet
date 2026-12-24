@@ -1,0 +1,30 @@
+name: macOS
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        runner: [macos-15-intel, macos-26]
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Build and verify the Universal app
+        run: |
+          make build
+          resources=.build/build/Violet.app/Contents/Resources
+          cmp LICENSE "$resources/LICENSE"
+          cmp THIRD_PARTY_NOTICES.md "$resources/THIRD_PARTY_NOTICES.md"
+          diff -r Resources/Themes "$resources/Themes"
+      - name: Compile the theme tools
+        run: make theme-tool preview-theme animate-still
+      - name: Run palette, offscreen rendering and overlay tests
+        run: make test

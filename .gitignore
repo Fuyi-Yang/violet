@@ -1,0 +1,57 @@
+# macOS and build output
+.DS_Store
+.build/
+.swiftpm/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.app/
+*.dSYM/
+*.dmg
+*.pkg
+*.zip
+*.log
+/Tests/Results/
+/Previews/
+
+# Local settings and signing files
+.env
+.env.*
+*.p12
+*.p8
+*.pem
+*.key
+*.cer
+*.mobileprovision
+*.provisionprofile
+*.keychain-db
+
+# Keep imported themes and personal media local.
+*.violettheme
+*.mp4
+*.m4v
+*.mov
+*.webm
+*.mkv
+*.gif
+*.webp
+*.avif
+*.heic
+*.jpeg
+*.jpg
+*.png
+*.psd
+*.mp3
+*.m4a
+*.wav
+
+# Only reviewed starter files belong in this directory.
+/Resources/Themes/*
+!/Resources/Themes/ember-coast.mp4
+!/Resources/Themes/ember-coast.jpg
+!/Resources/Themes/jade-mist.mp4
+!/Resources/Themes/jade-mist.jpg
+
+# Documentation previews from the bundled landscape.
+!/docs/images/ember-coast.png
+!/docs/images/ember-coast.gif
