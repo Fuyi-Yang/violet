@@ -1,10 +1,20 @@
 # Violet
 
-Play a local video behind your Mac’s desktop icons and give each wallpaper its own animated menu bar. Violet runs in the menu bar, shares one playback clock across displays and leaves your system wallpaper in place. Quit to reveal it again.
+Play a video behind your Mac’s desktop icons and give each wallpaper its own animated menu bar.
 
-![Ember Coast at sunset with the Tides overlay and simulated menu labels](docs/images/ember-coast.gif)
+<p align="center">
+  <img src="docs/images/violet-reverie.gif" width="100%" alt="Violet Reverie with purple light swirling around a figure beneath the Starlight menu bar">
+  <br>
+  <em>Violet Reverie with Starlight. The menu labels are simulated.</em>
+</p>
 
-*Ember Coast with Tides. The preview uses Violet’s artwork and simulated menu labels.* [View the larger still](docs/images/ember-coast.png)
+<p align="center">
+  <img src="docs/images/starlight.gif" width="100%" alt="A shooting star crosses the Starlight menu bar above swaying ornaments and a constellation">
+  <br>
+  <em>Starlight up close. A shooting star crosses the menu bar every four seconds.</em>
+</p>
+
+To try this effect on either included wallpaper or your own video, open **Customize Overlay…** and choose **Starlight** under **Design**. The full Violet Reverie movie is separate from the app.
 
 ## Build and run
 
@@ -19,7 +29,9 @@ open .build/build/Violet.app
 
 The first command compiles both architectures, assembles the app and signs it locally. It uses the included movies and Apple frameworks. No package downloads, developer account or external media are required for the build. The local signature is intended for use on the Mac that built it.
 
-Click the crescent in the menu bar. Violet has no Dock icon. **Ember Coast** starts automatically. Choose **Backgrounds → Jade Mist** to switch to the forest scene. For a permanent installation, quit Violet first and copy the built app into Applications. Check for an existing copy before replacing anything.
+Click the crescent in the menu bar. Violet has no Dock icon. [**Ember Coast**](docs/images/ember-coast.gif) starts automatically. Choose **Backgrounds → Jade Mist** to switch to the forest scene. Violet keeps playback in sync across displays. Quit to reveal your system wallpaper again.
+
+For a permanent installation, quit Violet first and copy the built app into Applications. Check for an existing copy before replacing anything.
 
 ## Make it yours
 
@@ -52,4 +64,4 @@ Run `make test` for palette, rendering and preference checks. Read the [live tes
 
 ## License
 
-Violet’s original code, theme prompt, documentation and included landscape examples are available under the [MIT License](LICENSE). See [third-party notices](THIRD_PARTY_NOTICES.md) for upstream credits and terms. Importing a file into Violet leaves its license unchanged.
+Violet’s original code, theme prompt, documentation and included landscape examples are available under the [MIT License](LICENSE). The Violet Reverie wallpaper artwork is shown here for preview and is excluded from that license. See [third-party notices](THIRD_PARTY_NOTICES.md) for upstream credits and terms. Importing a file into Violet leaves its license unchanged.

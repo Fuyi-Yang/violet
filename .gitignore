@@ -52,6 +52,8 @@ xcuserdata/
 !/Resources/Themes/jade-mist.mp4
 !/Resources/Themes/jade-mist.jpg
 
-# Documentation previews from the bundled landscape.
+# Reviewed README previews only.
+!/docs/images/violet-reverie.gif
+!/docs/images/starlight.gif
 !/docs/images/ember-coast.png
 !/docs/images/ember-coast.gif
